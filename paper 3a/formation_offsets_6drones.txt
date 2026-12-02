@@ -1,0 +1,8 @@
+# Six-drone regular hexagon offsets in meters: DRONE_ID dx dy
+# Radius = 0.65 m; adjacent drones are 0.65 m apart.
+# Keep this file in the same directory as the Python script.
+D1 0.650000 0.000000
+D2 0.325000 0.562917
+D3 -0.325000 0.562917
+D4 -0.650000 0.000000
+D5 -0.325000 -0.562917

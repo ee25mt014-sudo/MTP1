@@ -1,0 +1,198 @@
+ .gitignore                                         |    24 [32m+[m
+ .vscode/settings.json                              |     3 [32m+[m[31m-[m
+ crazyflie_5drone_same_radius_origin_avoidance.py   |   387 [32m+[m
+ crazyflie_optitrack_flight                         |   205 [32m+[m
+ crazyflie_optitrack_flight.py                      |   205 [32m+[m
+ crazyflie_swarm_obstacle_avoidance.py              |   339 [32m+[m
+ crazyflie_swarm_obstacle_avoidance1.py             |   339 [32m+[m
+ mock_drone.py                                      |    10 [32m+[m
+ mpc_with_consensus.py                              |   424 [32m+[m
+ paper 2.zip                                        |   Bin [31m0[m -> [32m15909[m bytes
+ paper 2/3_Drone_Paper1.py                          |   108 [32m+[m
+ paper 2/3_Drone_Paper1.zip                         |   Bin [31m0[m -> [32m6460[m bytes
+ paper 2/6_Drone_Paper1.py                          |   147 [32m+[m
+ paper 2/cache/6CF51204.json                        |  2376 [32m+[m
+ paper 2/cache/E9021A88.json                        |  3331 [32m+[m
+ paper 2/cache_drone_1/6CF51204.json                |  2376 [32m+[m
+ paper 2/cache_drone_1/E9021A88.json                |  3331 [32m+[m
+ paper 2/cache_drone_2/6CF51204.json                |  2376 [32m+[m
+ paper 2/cache_drone_2/E9021A88.json                |  3331 [32m+[m
+ paper 2/cache_drone_3/6CF51204.json                |  2376 [32m+[m
+ paper 2/cache_drone_3/E9021A88.json                |  3331 [32m+[m
+ paper 2/crazyflie_3drone_test.py                   |   186 [32m+[m
+ paper 2/crazyflie_6drone_test.py                   |   321 [32m+[m
+ paper 3a/Paper3_virtual_structure_3drones.py       |   507 [32m+[m
+ paper 3a/cache_drone_1/6CF51204.json               |  2376 [32m+[m
+ paper 3a/cache_drone_1/E9021A88.json               |  3331 [32m+[m
+ paper 3a/cache_drone_2/6CF51204.json               |  2376 [32m+[m
+ paper 3a/cache_drone_2/E9021A88.json               |  3331 [32m+[m
+ paper 3a/cache_drone_3/6CF51204.json               |  2376 [32m+[m
+ paper 3a/cache_drone_3/E9021A88.json               |  3331 [32m+[m
+ paper 3a/cache_drone_4/6CF51204.json               |  2376 [32m+[m
+ paper 3a/cache_drone_4/E9021A88.json               |  3331 [32m+[m
+ paper 3a/cache_drone_5/6CF51204.json               |  2376 [32m+[m
+ paper 3a/cache_drone_5/E9021A88.json               |  3331 [32m+[m
+ paper 3a/cache_drone_6/6CF51204.json               |  2376 [32m+[m
+ paper 3a/cache_drone_6/E9021A88.json               |  3331 [32m+[m
+ paper 3a/formation3drone.py                        |   507 [32m+[m
+ paper 3a/formation6drone.py                        |   513 [32m+[m
+ paper 3a/formation_log_step4.csv                   |   375 [32m+[m
+ paper 3a/formation_log_step4_6drones.csv           |   377 [32m+[m
+ paper 3a/formation_offsets_3drones.txt             |     5 [32m+[m
+ paper 3a/formation_offsets_6drones.txt             |     8 [32m+[m
+ paper 3a/requirements.txt                          |     1 [32m+[m
+ paper 3a/step1.py                                  |   256 [32m+[m
+ paper 3a/step2.py                                  |   354 [32m+[m
+ paper 3a/step3.py                                  |   371 [32m+[m
+ paper 3a/step4.py                                  |   507 [32m+[m
+ paper 3b/Chapter4_9Drones.py                       |   264 [32m+[m
+ paper 3b/Chapter4_CrazySim_9Drones.py              |   115 [32m+[m
+ paper 3b/cache/6CF51204.json                       |  2376 [32m+[m
+ paper 3b/cache/E9021A88.json                       |  3331 [32m+[m
+ paper 3b/cache_ch4_d1/6CF51204.json                |  2376 [32m+[m
+ paper 3b/cache_ch4_d1/E9021A88.json                |  3331 [32m+[m
+ paper 3b/cache_ch4_d2/6CF51204.json                |  2376 [32m+[m
+ paper 3b/cache_ch4_d2/E9021A88.json                |  3331 [32m+[m
+ paper 3b/cache_ch4_d3/6CF51204.json                |  2376 [32m+[m
+ paper 3b/cache_ch4_d3/E9021A88.json                |  3331 [32m+[m
+ paper 3b/cache_ch4_d4/6CF51204.json                |  2376 [32m+[m
+ paper 3b/cache_ch4_d4/E9021A88.json                |  3331 [32m+[m
+ paper 3b/cache_ch4_d5/6CF51204.json                |  2376 [32m+[m
+ paper 3b/cache_ch4_d5/E9021A88.json                |  3331 [32m+[m
+ paper 3b/cache_ch4_d6/6CF51204.json                |  2376 [32m+[m
+ paper 3b/cache_ch4_d6/E9021A88.json                |  3331 [32m+[m
+ paper 3b/cache_ch4_d7/6CF51204.json                |  2376 [32m+[m
+ paper 3b/cache_ch4_d7/E9021A88.json                |  3331 [32m+[m
+ paper 3b/cache_ch4_d8/6CF51204.json                |  2376 [32m+[m
+ paper 3b/cache_ch4_d8/E9021A88.json                |  3331 [32m+[m
+ paper 3b/cache_ch4_d9/6CF51204.json                |  2376 [32m+[m
+ paper 3b/cache_ch4_d9/E9021A88.json                |  3331 [32m+[m
+ .../crazysim_9drone_formation_log.csv              |  1054 [32m+[m
+ .../live_formation_and_error.png                   |   Bin [31m0[m -> [32m268672[m bytes
+ paper 3b/paper3_5.py                               |   555 [32m+[m
+ paper 3b/paper_ch4_9drone_rotationGRAPH.py         |   785 [32m+[m
+ paper 3b/paper_ch4_9drone_rotation_log.csv         |   371 [32m+[m
+ paper 3b/paper_ch4_results/figure_4_5_geometry.png |   Bin [31m0[m -> [32m434094[m bytes
+ .../figure_4_6_coordination_error.png              |   Bin [31m0[m -> [32m175688[m bytes
+ .../figure_4_7_absolute_errors.png                 |   Bin [31m0[m -> [32m676605[m bytes
+ .../figure_4_8_relative_errors.png                 |   Bin [31m0[m -> [32m624356[m bytes
+ .../figure_4_9_control_effort.png                  |   Bin [31m0[m -> [32m387269[m bytes
+ paper 3b/paper_ch4_results/metrics_all_cases.csv   |  5404 [32m++[m
+ paper 3b/paper_ch4_results/metrics_case_1.csv      |  1802 [32m+[m
+ paper 3b/paper_ch4_results/metrics_case_2.csv      |  1802 [32m+[m
+ paper 3b/paper_ch4_results/metrics_case_3.csv      |  1802 [32m+[m
+ paper 3b/requirements.txt                          |     3 [32m+[m
+ paper 3b/run_crazysim_9drones.sh                   |    21 [32m+[m
+ paper 3c/cache/6CF51204.json                       |  2376 [32m+[m
+ paper 3c/cache/E9021A88.json                       |  3331 [32m+[m
+ .../crazysim_two_drone_spiral_metrics.csv          |   252 [32m+[m
+ paper 3c/crazysim_two_drone_spiral_formation.py    |   122 [32m+[m
+ .../case_initial_F_0.10.csv                        | 90002 [32m+++++++++++++++++++[m
+ .../case_initial_F_0.43.csv                        | 90002 [32m+++++++++++++++++++[m
+ .../formation_measure.png                          |   Bin [31m0[m -> [32m68554[m bytes
+ .../formation_progress.png                         |   Bin [31m0[m -> [32m88320[m bytes
+ .../three_robot_desired_trajectories.png           |   Bin [31m0[m -> [32m280418[m bytes
+ .../tracking_errors.png                            |   Bin [31m0[m -> [32m212096[m bytes
+ .../case_initial_F_0.10.csv                        | 90002 [32m+++++++++++++++++++[m
+ .../case_initial_F_0.43.csv                        | 90002 [32m+++++++++++++++++++[m
+ .../figure_4_10_two_robot_spiral.png               |   Bin [31m0[m -> [32m294990[m bytes
+ .../figure_4_11_13_formation_measure.png           |   Bin [31m0[m -> [32m92970[m bytes
+ .../figure_4_12_14_tracking_errors.png             |   Bin [31m0[m -> [32m242430[m bytes
+ .../formation_progress_s.png                       |   Bin [31m0[m -> [32m104264[m bytes
+ .../case_initial_F_0.10.csv                        | 28249 [32m++++++[m
+ .../case_initial_F_0.43.csv                        | 28249 [32m++++++[m
+ .../figure_4_10_two_robot_spiral.png               |   Bin [31m0[m -> [32m194500[m bytes
+ .../figure_4_11_13_formation_measure.png           |   Bin [31m0[m -> [32m97588[m bytes
+ .../figure_4_12_14_tracking_errors.png             |   Bin [31m0[m -> [32m224681[m bytes
+ .../formation_progress_s.png                       |   Bin [31m0[m -> [32m100474[m bytes
+ paper 3c/three_robot_spiral.py                     |   814 [32m+[m
+ paper 3c/two_robot_spiral_formation.py             |   397 [32m+[m
+ paper4/cache/6CF51204.json                         |  2376 [32m+[m
+ paper4/cache/E9021A88.json                         |  3331 [32m+[m
+ paper4/cache_D1/6CF51204.json                      |  2376 [32m+[m
+ paper4/cache_D1/E9021A88.json                      |  3331 [32m+[m
+ paper4/cache_D2/6CF51204.json                      |  2376 [32m+[m
+ paper4/cache_D2/E9021A88.json                      |  3331 [32m+[m
+ paper4/cache_D3/6CF51204.json                      |  2376 [32m+[m
+ paper4/cache_D3/E9021A88.json                      |  3331 [32m+[m
+ paper4/crazyflie_blue_estimate_results.csv         |  1001 [32m+[m
+ paper4/crazyflie_hold_results.csv                  |  1001 [32m+[m
+ paper4/crazyflie_packet_loss_formation.py          |   348 [32m+[m
+ paper4/crazyflie_zero_results.csv                  |  1001 [32m+[m
+ paper4/figure1_trajectories.png                    |   Bin [31m0[m -> [32m214849[m bytes
+ paper4/figure2_pairwise_distances.png              |   Bin [31m0[m -> [32m692542[m bytes
+ paper4/figure3_formation_RMSE.png                  |   Bin [31m0[m -> [32m334486[m bytes
+ paper4/figure4_BLUE_estimation_error.png           |   Bin [31m0[m -> [32m455819[m bytes
+ .../blue_estimate_crazyflie_log.csv                |  1001 [32m+[m
+ paper4/three_drone_packet_loss.py                  |  1044 [32m+[m
+ .../automatica_crazysim_mujoco_16drones/README.md  |    69 [32m+[m
+ .../README.md\357\200\272Zone.Identifier"          |   Bin [31m0[m -> [32m118[m bytes
+ .../automatica_16_spawn.txt                        |    16 [32m+[m
+ ...matica_16_spawn.txt\357\200\272Zone.Identifier" |   Bin [31m0[m -> [32m118[m bytes
+ .../automatica_crazysim.py                         |  1134 [32m+[m
+ ...omatica_crazysim.py\357\200\272Zone.Identifier" |   Bin [31m0[m -> [32m118[m bytes
+ .../cache/6CF51204.json                            |  2376 [32m+[m
+ .../cache/E9021A88.json                            |  3331 [32m+[m
+ .../run_mujoco.sh                                  |    25 [32m+[m
+ .../run_mujoco.sh\357\200\272Zone.Identifier"      |   Bin [31m0[m -> [32m118[m bytes
+ .../setup_crazysim_ubuntu.sh                       |    43 [32m+[m
+ ..._crazysim_ubuntu.sh\357\200\272Zone.Identifier" |   Bin [31m0[m -> [32m118[m bytes
+ .../test_algorithm.py                              |    54 [32m+[m
+ .../test_algorithm.py\357\200\272Zone.Identifier"  |   Bin [31m0[m -> [32m118[m bytes
+ .../automatica_crazysim_mujoco_5drones/README.md   |   120 [32m+[m
+ .../README.md\357\200\272Zone.Identifier"          |   Bin [31m0[m -> [32m113[m bytes
+ .../automatica_crazysim.py                         |  1135 [32m+[m
+ ...omatica_crazysim.py\357\200\272Zone.Identifier" |   Bin [31m0[m -> [32m126[m bytes
+ .../automatica_hexagon_6.txt                       |     6 [32m+[m
+ ...atica_hexagon_6.txt\357\200\272Zone.Identifier" |   Bin [31m0[m -> [32m113[m bytes
+ .../automatica_pentagon_5.txt                      |     5 [32m+[m
+ ...tica_pentagon_5.txt\357\200\272Zone.Identifier" |   Bin [31m0[m -> [32m113[m bytes
+ .../cache/6CF51204.json                            |  2376 [32m+[m
+ .../cache/E9021A88.json                            |  3331 [32m+[m
+ .../crazysim_results/communication_events.csv      |   447 [32m+[m
+ .../crazysim_results/crazysim_live_graph.png       |   Bin [31m0[m -> [32m86337[m bytes
+ .../crazysim_results/formation_potential.csv       |   501 [32m+[m
+ .../crazysim_results/summary.txt                   |     6 [32m+[m
+ .../crazysim_results/target_pentagon.csv           |     6 [32m+[m
+ .../crazysim_results/trajectories.csv              |  2501 [32m+[m
+ .../run_mujoco.sh                                  |    26 [32m+[m
+ .../run_mujoco.sh\357\200\272Zone.Identifier"      |   Bin [31m0[m -> [32m113[m bytes
+ .../setup_crazysim_ubuntu.sh                       |    43 [32m+[m
+ ..._crazysim_ubuntu.sh\357\200\272Zone.Identifier" |   Bin [31m0[m -> [32m113[m bytes
+ .../test_algorithm.py                              |    55 [32m+[m
+ .../test_algorithm.py\357\200\272Zone.Identifier"  |   Bin [31m0[m -> [32m113[m bytes
+ paper6/figure2_data.csv                            |    19 [32m+[m
+ paper6/figure2_reproduction.png                    |   Bin [31m0[m -> [32m194965[m bytes
+ paper6/figure3_no_ack_events.csv                   |   741 [32m+[m
+ paper6/figure3_reproduction.png                    |   Bin [31m0[m -> [32m196087[m bytes
+ paper6/figure3_with_ack_events.csv                 |   687 [32m+[m
+ paper6/figure4_data.csv                            |    10 [32m+[m
+ paper6/figure4_reproduction.png                    |   Bin [31m0[m -> [32m85579[m bytes
+ paper6/live_graph_final.png                        |   Bin [31m0[m -> [32m171810[m bytes
+ paper6/new6drone.py                                |   791 [32m+[m
+ paper6/paper6res/Figure_1.png                      |   Bin [31m0[m -> [32m88518[m bytes
+ paper6/paper6res/Figure_2.png                      |   Bin [31m0[m -> [32m128769[m bytes
+ paper6/paper6res/Figure_3.png                      |   Bin [31m0[m -> [32m28222[m bytes
+ paper6/six_ship_results/01_xy_formation.png        |   Bin [31m0[m -> [32m59741[m bytes
+ .../six_ship_results/03_communication_events.png   |   Bin [31m0[m -> [32m27419[m bytes
+ paper6/six_ship_results/04_estimation_error.png    |   Bin [31m0[m -> [32m64191[m bytes
+ paper6/six_ship_results/fig2_Dmax_pi.png           |   Bin [31m0[m -> [32m103447[m bytes
+ paper6/six_ship_results/fig3_ack.png               |   Bin [31m0[m -> [32m69811[m bytes
+ paper6/six_ship_results/fig4_kappa.png             |   Bin [31m0[m -> [32m23845[m bytes
+ paper_ch4_five_spacecraft_dynamics.py              |   881 [32m+[m
+ practice_1.py                                      |   154 [32m+[m
+ step10_real_swarm_controller.py                    |   667 [32m+[m
+ step10_swarm_velocity_control.py                   |   526 [32m+[m
+ step11_improved_collision_avoidance.py             |   800 [32m+[m
+ step12_all_drone_collision_avoidance.py            |  1107 [32m+[m
+ step13_horizontal_collision_avoidance.py           |   290 [32m+[m
+ step1_one_drone.py                                 |    67 [32m+[m
+ step2_position_logging.py                          |   164 [32m+[m
+ step3_goal_control.py                              |   242 [32m+[m
+ step4_five_drone_connection.py                     |    74 [32m+[m
+ step5_five_drone_position.py                       |   206 [32m+[m
+ step6_consensus_calculation.py                     |   145 [32m+[m
+ step7_five_drone_velocity.py                       |   272 [32m+[m
+ step8_goal_consensus.py                            |   444 [32m+[m
+ step9_collision_avoidance.py                       |   542 [32m+[m
+ 197 files changed, 613053 insertions(+), 1 deletion(-)

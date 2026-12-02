@@ -1,0 +1,5 @@
+# DRONE_ID  UDP_URI dx_m dy_m
+# Triangle offsets are expressed in the formation frame and centered approximately at (0,0).
+D1 -0.70 -0.40
+D2 0.70 -0.40
+D3 0.00  0.80

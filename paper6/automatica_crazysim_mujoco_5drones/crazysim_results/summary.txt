@@ -1,0 +1,6 @@
+broadcast_count=446
+delivered_logical_links=1423
+dropped_logical_links=361
+packet_loss_probability=0.2
+kappa=6
+Rcom_vs_periodic=0.1784

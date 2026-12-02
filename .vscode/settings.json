@@ -6,5 +6,6 @@
     },
     "files.associations": {
         "bootloader.h": "c"
-    }
+    },
+    "cmake.sourceDirectory": "/wsl.localhost/Ubuntu-22.04/home/bharath/CrazySim/crazyflie-firmware/sitl_make"
 }

@@ -50,3 +50,27 @@ sitl_make/build/*
 *.elf
 
 tools/dependency/web/data.js
+
+# ==========================================
+# Additional CrazySim caches
+# ==========================================
+/cache_*/
+/venv/
+/.venv/
+
+# ==========================================
+# Chapter 4 generated simulation results
+# Keep the Python simulation source code
+# ==========================================
+/paper_ch4_five_spacecraft_control_effort.png
+/paper_ch4_five_spacecraft_formation_errors.png
+/paper_ch4_five_spacecraft_results.csv
+/paper_ch4_five_spacecraft_tracking_errors.png
+/paper_ch4_five_spacecraft_trajectories.png
+
+# ==========================================
+# Python tool caches
+# ==========================================
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
